@@ -171,167 +171,39 @@
 
     <div class="games-grid">
 
-      <!-- Featured game -->
+      <!-- 2D Tank Attack -->
       <div class="game-card featured reveal">
-        <div class="game-card-bg" style="background-image: url('./src/assets/game-overlay-1.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
-          <svg width="100%" height="100%" viewBox="0 0 900 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" style="display:none;">
-            <!-- Starfield -->
-            <rect width="900" height="400" fill="transparent"/>
-            <circle cx="50" cy="30" r="1.5" fill="white" opacity="0.5"/>
-            <circle cx="150" cy="80" r="1" fill="white" opacity="0.4"/>
-            <circle cx="300" cy="20" r="2" fill="white" opacity="0.6"/>
-            <circle cx="500" cy="60" r="1.5" fill="white" opacity="0.3"/>
-            <circle cx="700" cy="40" r="1" fill="white" opacity="0.5"/>
-            <circle cx="820" cy="90" r="2" fill="white" opacity="0.4"/>
-            <circle cx="180" cy="150" r="1" fill="white" opacity="0.3"/>
-            <circle cx="650" cy="120" r="1.5" fill="white" opacity="0.5"/>
-            <circle cx="450" cy="200" r="1" fill="white" opacity="0.4"/>
-            <!-- Nebula -->
-            <ellipse cx="600" cy="200" rx="250" ry="150" fill="rgba(100,50,200,0.08)"/>
-            <ellipse cx="650" cy="180" rx="180" ry="100" fill="rgba(50,100,200,0.06)"/>
-            <!-- Planet -->
-            <circle cx="700" cy="200" r="90" fill="#1a0a2e"/>
-            <circle cx="700" cy="200" r="90" fill="none" stroke="rgba(150,80,255,0.4)" stroke-width="1"/>
-            <ellipse cx="700" cy="200" rx="90" ry="20" fill="none" stroke="rgba(232,255,71,0.5)" stroke-width="2"/>
-            <circle cx="720" cy="175" r="25" fill="#2a1040" opacity="0.6"/>
-            <!-- Ship -->
-            <g transform="translate(200, 180)">
-              <polygon points="0,-30 15,15 0,5 -15,15" fill="#e8ff47" opacity="0.9"/>
-              <polygon points="-12,10 -25,25 -5,15" fill="rgba(232,255,71,0.5)"/>
-              <polygon points="12,10 25,25 5,15" fill="rgba(232,255,71,0.5)"/>
-              <ellipse cx="0" cy="18" rx="8" ry="12" fill="rgba(255,100,50,0.8)"/>
-              <ellipse cx="0" cy="22" rx="5" ry="8" fill="rgba(255,200,50,0.8)"/>
-            </g>
-            <!-- Laser -->
-            <line x1="200" y1="150" x2="500" y2="200" stroke="#e8ff47" stroke-width="2" opacity="0.6"/>
-            <line x1="200" y1="150" x2="500" y2="200" stroke="white" stroke-width="0.5" opacity="0.8"/>
-            <!-- HUD overlay -->
-            <rect x="20" y="20" width="120" height="50" fill="rgba(232,255,71,0.05)" rx="2"/>
-            <text x="30" y="38" font-family="monospace" font-size="9" fill="rgba(232,255,71,0.7)">SHIELDS: ████░</text>
-            <text x="30" y="54" font-family="monospace" font-size="9" fill="rgba(232,255,71,0.7)">SECTOR: 7-ALPHA</text>
-          </svg>
+        <div class="game-card-bg">
+          <video class="game-card-video" src="./public/videos/2D_Tank_Attack.mp4" autoplay muted loop playsinline preload="metadata" aria-label="2D Tank Attack gameplay"></video>
         </div>
         <div class="game-card-overlay"></div>
         <div class="game-card-content">
           <div class="game-tags">
-            <span class="tag">Space Shooter</span>
+            <span class="tag">Turn-Based Artillery</span>
             <span class="tag">Unity</span>
-            <span class="tag">Featured</span>
+            <span class="tag">Android / Desktop</span>
           </div>
-          <div class="game-title">VOID SECTOR</div>
-          <div class="game-desc">A relentless roguelite space shooter set in a dying galaxy. Procedural enemies, 40+ weapons, full gamepad support. 50,000+ downloads on itch.io.</div>
-          <a href="#" class="game-link">Play Now</a>
+          <div class="game-title">2D TANK ATTACK</div>
+          <div class="game-desc">A turn-based artillery duel across destructible hills. Five upgradable tanks, five weapons, a boss-filled campaign, and local two-player battles.</div>
+          <a href="https://github.com/BuggyMan21/2D_Tank_attack" class="game-link" target="_blank" rel="noopener">View on GitHub</a>
         </div>
       </div>
 
-      <!-- Game 2 -->
-      <div class="game-card reveal">
-        <div class="game-card-bg" style="background: linear-gradient(160deg, #0a180a 0%, #051505 50%, #0a1208 100%);">
-          <svg width="100%" height="100%" viewBox="0 0 500 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-            <rect width="500" height="300" fill="transparent"/>
-            <!-- Forest scene -->
-            <rect x="0" y="200" width="500" height="100" fill="#030a03"/>
-            <!-- Trees -->
-            <g opacity="0.8">
-              <polygon points="60,200 90,120 120,200" fill="#0a1a0a"/>
-              <polygon points="50,200 90,100 130,200" fill="#0d1f0d"/>
-              <rect x="82" y="190" width="16" height="20" fill="#060e06"/>
-            </g>
-            <g opacity="0.7">
-              <polygon points="160,200 190,110 220,200" fill="#0a1a0a"/>
-              <polygon points="150,200 190,90 230,200" fill="#0d1f0d"/>
-              <rect x="182" y="190" width="16" height="20" fill="#060e06"/>
-            </g>
-            <g>
-              <polygon points="280,200 315,95 350,200" fill="#0d1f0d"/>
-              <polygon points="270,200 315,75 360,200" fill="#122212"/>
-              <rect x="307" y="190" width="16" height="20" fill="#060e06"/>
-            </g>
-            <g opacity="0.6">
-              <polygon points="380,200 410,115 440,200" fill="#0a1a0a"/>
-              <polygon points="370,200 410,95 450,200" fill="#0d1f0d"/>
-              <rect x="402" y="190" width="16" height="20" fill="#060e06"/>
-            </g>
-            <!-- Glowing particles -->
-            <circle cx="100" cy="170" r="3" fill="#39ff14" opacity="0.7"/>
-            <circle cx="220" cy="155" r="2" fill="#39ff14" opacity="0.5"/>
-            <circle cx="340" cy="165" r="2.5" fill="#39ff14" opacity="0.6"/>
-            <circle cx="430" cy="170" r="2" fill="#39ff14" opacity="0.4"/>
-            <!-- Character silhouette -->
-            <rect x="238" y="170" width="10" height="20" fill="#122212"/>
-            <circle cx="243" cy="167" r="7" fill="#122212"/>
-            <!-- Lantern glow -->
-            <circle cx="255" cy="180" r="15" fill="rgba(255,200,50,0.15)"/>
-            <rect x="252" y="175" width="6" height="10" fill="#ffcc32"/>
-            <!-- Fog -->
-            <ellipse cx="250" cy="200" rx="200" ry="20" fill="rgba(30,60,20,0.3)"/>
-          </svg>
+      <!-- Apex Hunter -->
+      <div class="game-card featured reveal">
+        <div class="game-card-bg" style="background-image: url('./src/assets/game1.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+          <div style="position:absolute;inset:0;background: linear-gradient(180deg, rgba(0,0,0,0.12), rgba(0,0,0,0.45));"></div>
         </div>
         <div class="game-card-overlay"></div>
         <div class="game-card-content">
           <div class="game-tags">
-            <span class="tag">Horror</span>
-            <span class="tag">Godot</span>
-          </div>
-          <div class="game-title">THE HOLLOW WOODS</div>
-          <div class="game-desc">A psychological horror walking sim. No combat, just atmosphere, environmental storytelling, and dread.</div>
-          <a href="#" class="game-link">Play Now</a>
-        </div>
-      </div>
-
-      <!-- Game 3 -->
-      <div class="game-card reveal">
-        <div class="game-card-bg" style="background: linear-gradient(135deg, #1a0808 0%, #2a0a0a 50%, #180505 100%);">
-          <svg width="100%" height="100%" viewBox="0 0 500 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-            <rect width="500" height="300" fill="transparent"/>
-            <!-- Dungeon floor -->
-            <rect x="0" y="150" width="500" height="150" fill="#110606"/>
-            <!-- Wall tiles -->
-            <rect x="0" y="140" width="500" height="15" fill="#1a0808"/>
-            <!-- Tile grid -->
-            <line x1="100" y1="150" x2="100" y2="300" stroke="rgba(255,50,50,0.1)" stroke-width="1"/>
-            <line x1="200" y1="150" x2="200" y2="300" stroke="rgba(255,50,50,0.1)" stroke-width="1"/>
-            <line x1="300" y1="150" x2="300" y2="300" stroke="rgba(255,50,50,0.1)" stroke-width="1"/>
-            <line x1="400" y1="150" x2="400" y2="300" stroke="rgba(255,50,50,0.1)" stroke-width="1"/>
-            <line x1="0" y1="200" x2="500" y2="200" stroke="rgba(255,50,50,0.1)" stroke-width="1"/>
-            <line x1="0" y1="250" x2="500" y2="250" stroke="rgba(255,50,50,0.1)" stroke-width="1"/>
-            <!-- Torches -->
-            <rect x="95" y="128" width="6" height="15" fill="#5a2a00"/>
-            <ellipse cx="98" cy="125" rx="8" ry="12" fill="rgba(255,100,20,0.3)"/>
-            <ellipse cx="98" cy="128" rx="4" ry="7" fill="#ff6414"/>
-            <rect x="395" y="128" width="6" height="15" fill="#5a2a00"/>
-            <ellipse cx="398" cy="125" rx="8" ry="12" fill="rgba(255,100,20,0.3)"/>
-            <ellipse cx="398" cy="128" rx="4" ry="7" fill="#ff6414"/>
-            <!-- Hero (top-down) -->
-            <circle cx="250" cy="210" r="14" fill="#2a1040"/>
-            <circle cx="250" cy="210" r="12" fill="#3a1850"/>
-            <circle cx="250" cy="207" r="7" fill="#e8d5b0"/>
-            <!-- Sword -->
-            <line x1="260" y1="205" x2="285" y2="185" stroke="#c0c0c0" stroke-width="3"/>
-            <line x1="276" y1="192" x2="284" y2="184" stroke="#ff4d4d" stroke-width="4" opacity="0.6"/>
-            <!-- Monster -->
-            <circle cx="380" cy="210" r="16" fill="#2a0808"/>
-            <circle cx="372" cy="206" r="4" fill="#ff2020" opacity="0.8"/>
-            <circle cx="388" cy="206" r="4" fill="#ff2020" opacity="0.8"/>
-            <!-- Blood splatter -->
-            <circle cx="310" cy="220" r="3" fill="rgba(180,20,20,0.5)"/>
-            <circle cx="320" cy="215" r="2" fill="rgba(180,20,20,0.4)"/>
-            <circle cx="295" cy="225" r="2" fill="rgba(180,20,20,0.3)"/>
-            <!-- Treasure -->
-            <rect x="140" y="185" width="20" height="15" fill="#8b6914" rx="2"/>
-            <rect x="142" y="183" width="16" height="6" fill="#c8a020" rx="1"/>
-            <circle cx="150" cy="186" r="3" fill="#ffcc00"/>
-          </svg>
-        </div>
-        <div class="game-card-overlay"></div>
-        <div class="game-card-content">
-          <div class="game-tags">
-            <span class="tag">Dungeon Crawler</span>
+            <span class="tag">Top-Down Shooter</span>
             <span class="tag">Unity</span>
+            <span class="tag">New</span>
           </div>
-          <div class="game-title">IRON DESCENT</div>
-          <div class="game-desc">Turn-based dungeon crawler with procedurally generated floors, 80+ items, and brutal permadeath. Game Jam winner 2023.</div>
-          <a href="#" class="game-link">Play Now</a>
+          <div class="game-title">APEX HUNTER</div>
+          <div class="game-desc">A top-down survival shooter. Switch between three weapons, time your reloads, and dash out of danger to stay alive.</div>
+          <a href="https://sayandeep.itch.io/apexhunter" class="game-link">Play Now</a>
         </div>
       </div>
 
@@ -511,6 +383,6 @@
   </div>
 </footer>
 
-<script src="./script.js"></script>
+<script type="module" src="./script.js"></script>
 </body>
 </html>
